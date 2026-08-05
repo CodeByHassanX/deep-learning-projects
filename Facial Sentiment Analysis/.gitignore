@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Frontend builds
+frontend/dist/
+
+# Dataset (GitHub has 100MB file limit)
+data/fer2013.csv
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
